@@ -11,11 +11,9 @@ RAM：8G以上
 
 AI少女安卓版基本操作说明：
 ![image](https://github.com/tre6t45654/AI_shaonv/assets/105280822/9feda953-71d5-4cb9-89fa-e91acec8efe3)
-![image](https://github.com/tre6t45654/AI_shaonv/assets/105280822/9feda953-71d5-4cb9-89fa-e91acec8efe3)
 
 AI少女安卓版H场景操作说明：
 
-![image](https://github.com/tre6t45654/AI_shaonv/assets/105280822/8c328901-878b-4bfd-bb4a-085c22371204)
 ![image](https://github.com/tre6t45654/AI_shaonv/assets/105280822/8c328901-878b-4bfd-bb4a-085c22371204)
 
  
